@@ -51,6 +51,15 @@
 				<textFieldExpression><![CDATA["This report presents an overview of temperature model validation results for the following conditions."]]></textFieldExpression>
 			</textField>
 			<textField textAdjust="StretchHeight">
+				<reportElement positionType="Float" x="0" y="15" width="468" height="15" uuid="f9fde726-dec0-43aa-a288-309bd56fcf62">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement markup="styled">
+					<font fontName="Open Sans" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Project: " + $P{watershedName}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight">
 				<reportElement positionType="Float" x="0" y="30" width="468" height="15" uuid="cdb928af-d2fc-4377-be76-3002604e9ab6">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -77,15 +86,6 @@
 					<font fontName="Open Sans" size="10"/>
 				</textElement>
 				<textFieldExpression><![CDATA["Models:"]]></textFieldExpression>
-			</textField>
-			<textField textAdjust="StretchHeight">
-				<reportElement positionType="Float" x="0" y="15" width="468" height="15" uuid="f9fde726-dec0-43aa-a288-309bd56fcf62">
-					<property name="com.jaspersoft.studio.unit.height" value="px"/>
-				</reportElement>
-				<textElement markup="styled">
-					<font fontName="Open Sans" size="10"/>
-				</textElement>
-				<textFieldExpression><![CDATA["Project: " + $P{watershedName}]]></textFieldExpression>
 			</textField>
 		</band>
 	</columnHeader>
@@ -119,15 +119,6 @@
 		<band height="42" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			<textField textAdjust="StretchHeight">
-				<reportElement positionType="Float" x="0" y="15" width="468" height="15" uuid="ccf093c6-3347-4105-97c0-db608c544b0c">
-					<property name="com.jaspersoft.studio.unit.height" value="px"/>
-				</reportElement>
-				<textElement markup="styled">
-					<font fontName="Open Sans" size="10"/>
-				</textElement>
-				<textFieldExpression><![CDATA["Report Date: " + new SimpleDateFormat("MMMM dd, yyyy").format(new Date())]]></textFieldExpression>
-			</textField>
-			<textField textAdjust="StretchHeight">
 				<reportElement positionType="Float" x="0" y="0" width="468" height="15" uuid="077d6f3f-d402-4b84-b603-39cbfef28025">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 				</reportElement>
@@ -135,6 +126,15 @@
 					<font fontName="Open Sans" size="10"/>
 				</textElement>
 				<textFieldExpression><![CDATA["Simulation Date: " + $P{simulationDate}]]></textFieldExpression>
+			</textField>
+			<textField textAdjust="StretchHeight">
+				<reportElement positionType="Float" x="0" y="15" width="468" height="15" uuid="ccf093c6-3347-4105-97c0-db608c544b0c">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement markup="styled">
+					<font fontName="Open Sans" size="10"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Report Date: " + new SimpleDateFormat("MMMM dd, yyyy").format(new Date())]]></textFieldExpression>
 			</textField>
 			<break>
 				<reportElement x="0" y="41" width="469" height="1" uuid="d82855d1-57a2-4c3f-996e-a627eeef253a">

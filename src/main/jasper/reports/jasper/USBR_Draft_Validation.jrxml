@@ -6,6 +6,13 @@
 	<property name="com.jaspersoft.studio.book.group.cover.footer" value="Backcover"/>
 	<property name="net.sf.jasperreports.data.adapter" value="USBRAutomatedReportDataAdapter.xml"/>
 	<property name="net.sf.jasperreports.export.docx.frames.as.nested.tables" value="false"/>
+	<!-- Section 508: produce a tagged PDF with document language and title -->
+	<property name="net.sf.jasperreports.export.pdf.tagged" value="true"/>
+	<property name="net.sf.jasperreports.export.pdf.tag.language" value="en-US"/>
+	<property name="net.sf.jasperreports.export.pdf.metadata.title" value="USBR WTMP Summary Report"/>
+	<property name="net.sf.jasperreports.export.pdf.display.metadata.title" value="true"/>
+	<property name="net.sf.jasperreports.export.pdf.metadata.author" value="Bureau of Reclamation"/>
+	<property name="net.sf.jasperreports.export.pdf.metadata.subject" value="Water Temperature Modeling Platform (WTMP) report"/>
 	<parameter name="watershedName" class="java.lang.String" isForPrompting="false"/>
 	<parameter name="simulationName" class="java.lang.String" isForPrompting="false"/>
 	<parameter name="analysisStartTime" class="java.lang.String" isForPrompting="false"/>

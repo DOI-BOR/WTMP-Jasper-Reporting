@@ -53,7 +53,9 @@
 			<band height="35">
 				<property name="com.jaspersoft.studio.unit.height" value="px"/>
 				<textField textAdjust="StretchHeight" bookmarkLevel="1">
-					<reportElement stretchType="ElementGroupHeight" x="0" y="5" width="468" height="30" forecolor="#2F5496" uuid="9739f831-84d0-49a8-80cd-e2ae6904e9f4"/>
+					<reportElement stretchType="ElementGroupHeight" x="0" y="5" width="468" height="30" forecolor="#2F5496" uuid="9739f831-84d0-49a8-80cd-e2ae6904e9f4">
+						<property name="net.sf.jasperreports.export.accessibility.tag" value="h1"/>
+					</reportElement>
 					<textElement markup="styled">
 						<font fontName="Open Sans" size="20" isBold="true"/>
 					</textElement>
@@ -85,6 +87,7 @@
 				<printWhenExpression><![CDATA[$F{ReportSubgroupDescription}!=null]]></printWhenExpression>
 				<textField textAdjust="StretchHeight" isBlankWhenNull="true" bookmarkLevel="2">
 					<reportElement positionType="Float" stretchType="ElementGroupHeight" x="0" y="5" width="468" height="26" forecolor="#2F5496" uuid="0930ebfe-0d93-4335-9738-ebb5c056f57e">
+						<property name="net.sf.jasperreports.export.accessibility.tag" value="h2"/>
 						<property name="com.jaspersoft.studio.unit.height" value="px"/>
 					</reportElement>
 					<textElement markup="styled">

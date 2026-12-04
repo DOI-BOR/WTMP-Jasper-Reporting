@@ -40,6 +40,10 @@
 		<property name="net.sf.jasperreports.xpath.field.expression" value="@FigureDescription"/>
 		<fieldDescription><![CDATA[@FigureDescription]]></fieldDescription>
 	</field>
+	<field name="AltText" class="java.lang.String">
+		<property name="net.sf.jasperreports.xpath.field.expression" value="@AltText"/>
+		<fieldDescription><![CDATA[@AltText]]></fieldDescription>
+	</field>
 	<field name="FigureNumber" class="java.lang.Integer">
 		<property name="net.sf.jasperreports.xpath.field.expression" value="@FigureNumber"/>
 		<fieldDescription><![CDATA[@FigureNumber]]></fieldDescription>
@@ -96,6 +100,14 @@
 	<summary>
 		<band height="503" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<image scaleImage="RetainShape">
+				<reportElement x="0" y="0" width="468" height="500" uuid="a11056c3-2ae1-49f2-b5f5-3ec9e59f41f0">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+					<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				</reportElement>
+				<imageExpression><![CDATA[$P{RUN_DIR}+"\\images\\"+$F{Profile_Image}]]></imageExpression>
+				<hyperlinkTooltipExpression><![CDATA[($F{AltText} != null && $F{AltText}.trim().length() > 0) ? $F{AltText} : "Figure "+$P{p_FigureNumber}+". "+$P{p_FigureDescription}]]></hyperlinkTooltipExpression>
+			</image>
 			<textField textAdjust="StretchHeight" bookmarkLevel="3">
 				<reportElement x="1" y="501" width="466" height="1" uuid="aedffe87-e78e-4ddb-908b-ec98e0424fbf">
 					<property name="com.jaspersoft.studio.unit.y" value="px"/>
@@ -107,13 +119,6 @@
 				<textFieldExpression><![CDATA["Figure "+$P{p_FigureNumber}+". "+$P{p_FigureDescription}]]></textFieldExpression>
 				<anchorNameExpression><![CDATA["Figure "+$P{p_FigureNumber}+". "+$P{p_FigureDescription}]]></anchorNameExpression>
 			</textField>
-			<image scaleImage="RetainShape">
-				<reportElement x="0" y="0" width="468" height="500" uuid="a11056c3-2ae1-49f2-b5f5-3ec9e59f41f0">
-					<property name="com.jaspersoft.studio.unit.height" value="px"/>
-					<property name="com.jaspersoft.studio.unit.width" value="px"/>
-				</reportElement>
-				<imageExpression><![CDATA[$P{RUN_DIR}+"\\images\\"+$F{Profile_Image}]]></imageExpression>
-			</image>
 			<break>
 				<reportElement positionType="Float" x="0" y="502" width="468" height="1" uuid="e9fef97b-06d5-4ae0-9c13-1f07bf4018d1">
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>

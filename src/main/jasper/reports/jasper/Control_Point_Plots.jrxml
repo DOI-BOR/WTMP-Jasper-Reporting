@@ -31,6 +31,10 @@
 		<property name="net.sf.jasperreports.xpath.field.expression" value="@FigureDescription"/>
 		<fieldDescription><![CDATA[@FigureDescription]]></fieldDescription>
 	</field>
+	<field name="AltText" class="java.lang.String">
+		<property name="net.sf.jasperreports.xpath.field.expression" value="@AltText"/>
+		<fieldDescription><![CDATA[@AltText]]></fieldDescription>
+	</field>
 	<field name="FigureNumber" class="java.lang.Integer">
 		<property name="net.sf.jasperreports.xpath.field.expression" value="@FigureNumber"/>
 		<fieldDescription><![CDATA[@FigureNumber]]></fieldDescription>
@@ -86,6 +90,11 @@
 	</pageFooter>
 	<summary>
 		<band height="241" splitType="Stretch">
+			<image scaleImage="RetainShape">
+				<reportElement x="0" y="10" width="468" height="230" uuid="a11056c3-2ae1-49f2-b5f5-3ec9e59f41f0"/>
+				<imageExpression><![CDATA[$P{RUN_DIR}+"\\images\\"+$F{Output_Image}]]></imageExpression>
+				<hyperlinkTooltipExpression><![CDATA[($F{AltText} != null && $F{AltText}.trim().length() > 0) ? $F{AltText} : "Figure "+$F{FigureNumber}+". "+$F{FigureDescription}]]></hyperlinkTooltipExpression>
+			</image>
 			<textField textAdjust="StretchHeight" bookmarkLevel="3">
 				<reportElement x="0" y="240" width="467" height="1" uuid="aedffe87-e78e-4ddb-908b-ec98e0424fbf">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
@@ -96,10 +105,6 @@
 				<textFieldExpression><![CDATA["Figure "+$F{FigureNumber}+". "+$F{FigureDescription}]]></textFieldExpression>
 				<anchorNameExpression><![CDATA["Figure "+$F{FigureNumber}+". "+$F{FigureDescription}]]></anchorNameExpression>
 			</textField>
-			<image scaleImage="RetainShape">
-				<reportElement x="0" y="10" width="468" height="230" uuid="a11056c3-2ae1-49f2-b5f5-3ec9e59f41f0"/>
-				<imageExpression><![CDATA[$P{RUN_DIR}+"\\images\\"+$F{Output_Image}]]></imageExpression>
-			</image>
 		</band>
 	</summary>
 </jasperReport>

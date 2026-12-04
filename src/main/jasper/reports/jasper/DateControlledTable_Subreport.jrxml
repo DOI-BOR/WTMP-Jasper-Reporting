@@ -75,6 +75,10 @@
 		<property name="net.sf.jasperreports.xpath.field.expression" value="@Background_Color"/>
 		<fieldDescription><![CDATA[@Background_Color]]></fieldDescription>
 	</field>
+	<field name="Text_Color" class="java.lang.String">
+		<property name="net.sf.jasperreports.xpath.field.expression" value="@Text_Color"/>
+		<fieldDescription><![CDATA[@Text_Color]]></fieldDescription>
+	</field>
 	<field name="Row_name" class="java.lang.String">
 		<property name="net.sf.jasperreports.xpath.field.expression" value="@Row_name"/>
 		<fieldDescription><![CDATA[@Row_name]]></fieldDescription>
@@ -131,6 +135,18 @@
 	<summary>
 		<band height="90" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<textField textAdjust="StretchHeight" bookmarkLevel="3">
+				<reportElement positionType="Float" x="0" y="8" width="468" height="22" uuid="aaea8a97-8f1e-40d4-922f-4711a6eba8ff">
+					<property name="com.jaspersoft.studio.unit.y" value="px"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<box topPadding="3" bottomPadding="2"/>
+				<textElement verticalAlignment="Top" markup="styled">
+					<font fontName="Open Sans" size="10" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Table "+$F{TableNumber}+". "+$F{TableDescription}]]></textFieldExpression>
+				<anchorNameExpression><![CDATA["Table "+$F{TableNumber}+". "+$F{TableDescription}]]></anchorNameExpression>
+			</textField>
 			<crosstab>
 				<reportElement positionType="Float" x="0" y="30" width="468" height="60" uuid="9c533986-f1ec-4b4e-8c22-5886c797447c">
 					<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
@@ -293,6 +309,9 @@
 				<measure name="Background_Color" class="java.lang.String">
 					<measureExpression><![CDATA[LEFT($F{Background_Color},7)]]></measureExpression>
 				</measure>
+				<measure name="Text_Color" class="java.lang.String">
+					<measureExpression><![CDATA[$F{Text_Color}]]></measureExpression>
+				</measure>
 				<crosstabCell width="57" height="20">
 					<cellContents mode="Transparent">
 						<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -305,6 +324,7 @@
 						<textField textAdjust="StretchHeight" pattern="#,##0.00" isBlankWhenNull="false">
 							<reportElement positionType="Float" stretchType="ContainerHeight" mode="Opaque" x="0" y="0" width="57" height="20" uuid="ca509797-d97f-4b9d-be95-5277144c159f">
 								<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$V{Background_Color}]]></propertyExpression>
+								<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$V{Text_Color}]]></propertyExpression>
 							</reportElement>
 							<box padding="2"/>
 							<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">
@@ -369,18 +389,6 @@
 					</cellContents>
 				</crosstabCell>
 			</crosstab>
-			<textField textAdjust="StretchHeight" bookmarkLevel="3">
-				<reportElement positionType="Float" x="0" y="8" width="468" height="22" uuid="aaea8a97-8f1e-40d4-922f-4711a6eba8ff">
-					<property name="com.jaspersoft.studio.unit.y" value="px"/>
-					<property name="com.jaspersoft.studio.unit.height" value="px"/>
-				</reportElement>
-				<box topPadding="3" bottomPadding="2"/>
-				<textElement verticalAlignment="Top" markup="styled">
-					<font fontName="Open San" size="10" isBold="true"/>
-				</textElement>
-				<textFieldExpression><![CDATA["Table "+$F{TableNumber}+". "+$F{TableDescription}]]></textFieldExpression>
-				<anchorNameExpression><![CDATA["Table "+$F{TableNumber}+". "+$F{TableDescription}]]></anchorNameExpression>
-			</textField>
 		</band>
 	</summary>
 </jasperReport>
