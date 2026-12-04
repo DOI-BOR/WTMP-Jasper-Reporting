@@ -62,6 +62,10 @@
 		<property name="net.sf.jasperreports.xpath.field.expression" value="@Background_Color"/>
 		<fieldDescription><![CDATA[@Background_Color]]></fieldDescription>
 	</field>
+	<field name="Text_Color" class="java.lang.String">
+		<property name="net.sf.jasperreports.xpath.field.expression" value="@Text_Color"/>
+		<fieldDescription><![CDATA[@Text_Color]]></fieldDescription>
+	</field>
 	<field name="Row_name" class="java.lang.String">
 		<property name="net.sf.jasperreports.xpath.field.expression" value="@Row_name"/>
 		<fieldDescription><![CDATA[@Row_name]]></fieldDescription>
@@ -255,6 +259,9 @@
 				<measure name="Background_Color" class="java.lang.String">
 					<measureExpression><![CDATA[LEFT($F{Background_Color},7)]]></measureExpression>
 				</measure>
+				<measure name="Text_Color" class="java.lang.String">
+					<measureExpression><![CDATA[$F{Text_Color}]]></measureExpression>
+				</measure>
 				<crosstabCell width="61" height="20">
 					<cellContents mode="Opaque" style="Crosstab_CD">
 						<property name="com.jaspersoft.studio.unit.width" value="px"/>
@@ -267,6 +274,7 @@
 						<textField textAdjust="StretchHeight">
 							<reportElement mode="Opaque" x="0" y="0" width="61" height="20" uuid="ca509797-d97f-4b9d-be95-5277144c159f">
 								<propertyExpression name="net.sf.jasperreports.style.backcolor"><![CDATA[$V{Background_Color}]]></propertyExpression>
+								<propertyExpression name="net.sf.jasperreports.style.forecolor"><![CDATA[$V{Text_Color}]]></propertyExpression>
 							</reportElement>
 							<box padding="2"/>
 							<textElement textAlignment="Left" verticalAlignment="Middle" markup="styled">

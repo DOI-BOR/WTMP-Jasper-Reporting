@@ -56,6 +56,7 @@
 		<band height="60">
 			<textField>
 				<reportElement style="Title" x="0" y="28" width="468" height="32" forecolor="#2F5496" uuid="7c16c86a-b423-4ea8-96e1-c1854c1b7727">
+					<property name="net.sf.jasperreports.export.accessibility.tag" value="h1"/>
 					<property name="local_mesure_unitwidth" value="pixel"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>

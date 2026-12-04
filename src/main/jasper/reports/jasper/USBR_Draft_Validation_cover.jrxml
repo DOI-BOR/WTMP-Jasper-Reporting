@@ -51,15 +51,10 @@
 	<title>
 		<band height="792" splitType="Stretch">
 			<property name="com.jaspersoft.studio.unit.height" value="px"/>
-			<image scaleImage="FillFrame">
-				<reportElement x="0" y="319" width="612" height="473" uuid="7d5f399a-cbec-48b3-979b-064c0b477ca2">
-					<property name="local_mesure_unitx" value="pixel"/>
-					<property name="com.jaspersoft.studio.unit.x" value="px"/>
-				</reportElement>
-				<imageExpression><![CDATA[$P{Install_Dir}+"\\reports\\Jasper\\wave.png"]]></imageExpression>
-			</image>
 			<textField>
-				<reportElement positionType="Float" stretchType="RelativeToBandHeight" x="72" y="116" width="468" height="41" forecolor="#2F5496" uuid="5bb49d37-ea51-4ca3-a18a-38cb0e66e0ee"/>
+				<reportElement positionType="Float" stretchType="RelativeToBandHeight" x="72" y="116" width="468" height="41" forecolor="#2F5496" uuid="5bb49d37-ea51-4ca3-a18a-38cb0e66e0ee">
+					<property name="net.sf.jasperreports.export.accessibility.tag" value="h1"/>
+				</reportElement>
 				<box leftPadding="0" rightPadding="0"/>
 				<textElement textAlignment="Left" markup="styled">
 					<font fontName="Open Sans" size="20"/>
@@ -88,16 +83,6 @@
 				<textFieldExpression><![CDATA["Simulation: " + $P{simulationName}]]></textFieldExpression>
 			</textField>
 			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
-				<reportElement positionType="Float" stretchType="RelativeToBandHeight" x="72" y="295" width="468" height="19" uuid="8a253331-fd4c-4183-8696-67b9a2d8e721">
-					<property name="com.jaspersoft.studio.unit.height" value="px"/>
-				</reportElement>
-				<box leftPadding="20" rightPadding="20"/>
-				<textElement textAlignment="Left" markup="styled">
-					<font fontName="Open Sans" size="11"/>
-				</textElement>
-				<textFieldExpression><![CDATA["Report Date: " + new SimpleDateFormat("MMMM dd, yyyy").format(new Date())]]></textFieldExpression>
-			</textField>
-			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
 				<reportElement positionType="Float" stretchType="RelativeToBandHeight" x="72" y="276" width="468" height="19" uuid="f8ca8d37-471b-48d7-b99a-91e57d23fa8e">
 					<property name="com.jaspersoft.studio.unit.height" value="px"/>
 				</reportElement>
@@ -107,6 +92,24 @@
 				</textElement>
 				<textFieldExpression><![CDATA["Simulation Date: " + $P{simulationDate}]]></textFieldExpression>
 			</textField>
+			<textField textAdjust="StretchHeight" isBlankWhenNull="true">
+				<reportElement positionType="Float" stretchType="RelativeToBandHeight" x="72" y="295" width="468" height="19" uuid="8a253331-fd4c-4183-8696-67b9a2d8e721">
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<box leftPadding="20" rightPadding="20"/>
+				<textElement textAlignment="Left" markup="styled">
+					<font fontName="Open Sans" size="11"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Report Date: " + new SimpleDateFormat("MMMM dd, yyyy").format(new Date())]]></textFieldExpression>
+			</textField>
+			<image scaleImage="FillFrame">
+				<reportElement x="0" y="319" width="612" height="473" uuid="7d5f399a-cbec-48b3-979b-064c0b477ca2">
+					<property name="local_mesure_unitx" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				</reportElement>
+				<imageExpression><![CDATA[$P{Install_Dir}+"\\reports\\Jasper\\wave.png"]]></imageExpression>
+				<hyperlinkTooltipExpression><![CDATA["Decorative graphic of blue water waves"]]></hyperlinkTooltipExpression>
+			</image>
 		</band>
 	</title>
 </jasperReport>

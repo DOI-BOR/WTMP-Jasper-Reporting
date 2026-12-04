@@ -53,6 +53,7 @@
 		<band height="60">
 			<textField textAdjust="StretchHeight">
 				<reportElement style="Title" x="0" y="28" width="468" height="32" forecolor="#2F5496" uuid="84ab850e-6c31-4d09-9e32-25257fddb692">
+					<property name="net.sf.jasperreports.export.accessibility.tag" value="h1"/>
 					<property name="local_mesure_unitwidth" value="pixel"/>
 					<property name="com.jaspersoft.studio.unit.width" value="px"/>
 				</reportElement>
